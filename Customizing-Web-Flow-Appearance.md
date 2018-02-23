@@ -22,11 +22,15 @@ The following example configures path to the application.properties file for Tom
 
 1. Configure variable spring.config.location in Context configuration file [path_to_your_tomcat]/conf/Catalina/[host]/[path_in_URL].xml
 
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Context>
     <Environment name="spring.config.location" value="/path/to/your/application.properties" type="java.lang.String"/>
 </Context>
+```
+
 2. Update the path for ext-resources in application.properties reflecting your deployment:
+
 ```properties
 powerauth.webflow.page.ext-resources.location=file:/path/to/ext-resources
 ```
