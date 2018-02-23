@@ -5,9 +5,9 @@ https://github.com/lime-company/powerauth-webflow-customization/tree/master/ext-
 ## Overriding Web Flow resources
 
 The general process of updating Web Flow resources:
-* Clone project [powerauth-webflow-customization](https://github.com/lime-company/powerauth-webflow-customization) from GitHub
-* (Optional) Create a separate GitHub repository based on powerauth-webflow-customization project for storing your resources customizations
-* Update Web Flow resources by overriding existing texts, CSS, fonts and images or by adding additional resources
+* Clone project [powerauth-webflow-customization](https://github.com/lime-company/powerauth-webflow-customization) from GitHub.
+* (Optional) Create a separate GitHub repository based on powerauth-webflow-customization project for storing your resources customizations.
+* Update Web Flow resources by overriding existing texts, CSS, fonts and images or by adding additional resources.
 * (Optional) Commit and push changes to your Web Flow customizations GitHub repository, in case you created it in the previous step.
 * When deploying Web Flow, update the following Spring boot property (currently present in application.properties):
 
