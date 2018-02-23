@@ -9,7 +9,7 @@ The general process of updating Web Flow resources:
 * (Optional) Create a separate GitHub repository based on powerauth-webflow-customization project for storing your resources customizations.
 * Update Web Flow resources by overriding existing texts, CSS, fonts and images or by adding additional resources.
 * (Optional) Commit and push changes to your Web Flow customizations GitHub repository, in case you created it in the previous step.
-* When deploying Web Flow, configure the following Spring boot property (currently present in [application.properties](https://github.com/lime-company/powerauth-webflow/blob/develop/powerauth-webflow/src/main/resources/application.properties)):
+* When deploying Web Flow, configure the following Spring boot property (present in Web Flow [application.properties](https://github.com/lime-company/powerauth-webflow/blob/develop/powerauth-webflow/src/main/resources/application.properties)):
 
 ```properties
 powerauth.webflow.page.ext-resources.location=classpath:/static/resources/
