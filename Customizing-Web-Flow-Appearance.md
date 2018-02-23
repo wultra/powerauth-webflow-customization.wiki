@@ -40,22 +40,24 @@ See documentation for configuration of environment properties of your container 
 ## Customizing Web Flow texts
 
 Web Flow texts are stored in ext-resources/message_[lang].properties files, see:
-https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/messages_en.properties
-https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/messages_cs.properties
+
+* [ext-resources/messages_en.properties](https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/messages_en.properties)
+
+* [ext-resources/messages_cs.properties](https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/messages_cs.properties)
 
 After you make a copy of the powerauth-webflow-customization project, you can update the texts and deploy changes to the folder /path/to/your/ext-resources.
 
 ## Customizing Web Flow CSS styles
 
 Web Flow CSS files are stored in ext-resources/css folder, see:
-https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/css/main.css
+* [ext-resources/css/main.css](https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/css/main.css)
 
 After you make a copy of the powerauth-webflow-customization project, you can update the CSS and deploy changes to the folder /path/to/your/ext-resources/css.
 
 ## Customizing Web Flow images
 
 Web Flow images are stored in ext-resources/images folder, see:
-https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/images
+* [ext-resources/images](https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/images)
 
 After you make a copy of the powerauth-webflow-customization project, you can update the images and deploy changes to the folder /path/to/your/ext-resources/css.
 
