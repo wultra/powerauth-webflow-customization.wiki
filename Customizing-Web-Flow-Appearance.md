@@ -1,4 +1,4 @@
-All Web Flow resources which can be customized are available in the ext-resources folder:
+Web Flow resources which can be customized are available in the ext-resources folder:
 
 https://github.com/lime-company/powerauth-webflow-customization/tree/master/ext-resources
 
