@@ -50,7 +50,7 @@ After you make a copy of the powerauth-webflow-customization project, you can up
 ## Customizing Web Flow CSS styles
 
 Web Flow CSS files are stored in ext-resources/css folder, see:
-* [ext-resources/css/main.css](https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/css/main.css)
+* [ext-resources/css](https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/css)
 
 After you make a copy of the powerauth-webflow-customization project, you can update the CSS and deploy changes to the folder /path/to/your/ext-resources/css.
 
