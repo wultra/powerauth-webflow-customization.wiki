@@ -32,15 +32,38 @@ The following example configures path to the application.properties file for Tom
 2. Update the path for ext-resources in application.properties reflecting your deployment:
 
 ```properties
-powerauth.webflow.page.ext-resources.location=file:/path/to/ext-resources
+powerauth.webflow.page.ext-resources.location=file:/path/to/your/ext-resources
 ```
 
 See documentation for configuration of environment properties of your container in case you don't use Tomcat.
 
-## Customizing texts
+## Customizing Web Flow texts
 
-## Customizing CSS styles
+Web Flow texts are stored in ext-resources/message_[lang].properties files, see:
+https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/messages_en.properties
+https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/messages_cs.properties
 
-## Customizing images
+After you make a copy of the powerauth-webflow-customization project, you can update the texts and deploy changes to the folder /path/to/your/ext-resources.
 
-## Customizing fonts 
+## Customizing Web Flow CSS styles
+
+Web Flow CSS files are stored in ext-resources/css folder, see:
+https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/css/main.css
+
+After you make a copy of the powerauth-webflow-customization project, you can update the CSS and deploy changes to the folder /path/to/your/ext-resources/css.
+
+## Customizing Web Flow images
+
+Web Flow images are stored in ext-resources/images folder, see:
+https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/images
+
+After you make a copy of the powerauth-webflow-customization project, you can update the images and deploy changes to the folder /path/to/your/ext-resources/css.
+
+You can also add new images and configure these images in overriden CSS files. 
+
+## Customizing Web Flow fonts
+
+Additional fonts for Web Flow can be stored in ext-resources/fonts folder (currently not available in the customization project - standard HTML fonts are used in Web Flow).
+
+After you make a copy of the powerauth-webflow-customization project, you can add new fonts to the folder /path/to/your/ext-resources/fonts and update the CSS to use the added fonts in Web Flow.
+
