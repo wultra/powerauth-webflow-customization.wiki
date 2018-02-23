@@ -20,7 +20,7 @@ https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-ext
 
 The following example configures path to the application.properties file for Tomcat.
 
-1. Configure variable spring.config.location in Context configuration file [path_to_your_tomcat]/conf/Catalina/[host]/[path_in_URL].xml
+1. Configure variable **spring.config.location** in Context configuration file [path_to_your_tomcat]/conf/Catalina/[host]/[path_in_URL].xml
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
