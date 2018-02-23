@@ -4,7 +4,7 @@ https://github.com/lime-company/powerauth-webflow-customization/tree/master/ext-
 
 ## Overriding Web Flow resources
 
-The general process of updating Web Flow resources is following:
+The general process of updating Web Flow resources:
 * Clone project [powerauth-webflow-customization](https://github.com/lime-company/powerauth-webflow-customization) from GitHub
 * (Optional) Create a separate GitHub repository based on powerauth-webflow-customization project for storing resources customizations
 * Update Web Flow resources by overwriting existing texts, CSS, fonts and images or by adding additional resources
