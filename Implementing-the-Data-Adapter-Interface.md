@@ -23,7 +23,7 @@ Following steps are required for customization of Data Adapter.
    * [sendAuthorizationSMS](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L92) (optional) - implementation is required in case any Web Flow operation needs to authorize the user using SMS authorization
 
 2. Implement the DataAdapter interface:
-  * Clone project powerauth-webflow-customization from GitHub.
+  * Clone project [powerauth-webflow-customization](https://github.com/lime-company/powerauth-webflow-customization) from GitHub.
   * (Optional) Create a separate GitHub repository based on powerauth-webflow-customization project for storing your resources customizations.
   * Update the pom.xml to add any required additional dependencies.
   * Create proprietary client (+ client config) for your web services.
