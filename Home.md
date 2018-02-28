@@ -2,5 +2,5 @@ The purpose of this project is to provide client specific customization, such as
 
 Web Flow can be customized in two main areas:
 * Appearance (texts, CSS, fonts and images) - chapter [Customizing Web Flow Appearance](Customizing-Web-Flow-Appearance)
-* Integration with clients backends - chapter [Implementing Data Adapter Interface](Implementing-Data-Adapter-Interface)
+* Integration with clients backends - chapter [Implementing the Data Adapter Interface](Implementing-the-Data-Adapter-Interface)
 
