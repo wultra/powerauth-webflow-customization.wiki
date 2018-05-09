@@ -1,3 +1,8 @@
+---
+layout: page
+title: Implementing the Data Adapter Interface
+---
+
 Data Adapter is used for connecting Web Flow to client backend systems. It allows to interact with backends for user authentication, SMS authorization, read additional data required for the operation as well as notify client backend about operation changes.   
 
 ## DataAdapter Interface
@@ -9,7 +14,7 @@ The interface methods are defined in the [DataAdapter interface](https://github.
 - [fetchBankAccounts](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L65) - retrieve bank account information for given user
 - [formDataChangedNotification](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L74) - method is called when operation form data changes to allow notification of client backends
 - [operationChangedNotification](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L83) - method is called when operation status changes to allow notification of client backends
-- [sendAuthorizationSMS](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L92) - send authorization SMS with OTP 
+- [sendAuthorizationSMS](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L92) - send authorization SMS with OTP
 
 ## Customizing Data Adapter
 

@@ -1,6 +1,11 @@
+---
+layout: page
+title: PowerAuth Web Flow Customization
+---
+
 The purpose of this project is to provide client specific customization, such as adapting to client backend APIs, CSS customization, updated texts, images, fonts and other changes required for customizing Web Flow for clients.
 
 Web Flow can be customized in two main areas:
-* Appearance (texts, CSS, fonts and images) - chapter [Customizing Web Flow Appearance](Customizing-Web-Flow-Appearance)
-* Integration with clients backends - chapter [Implementing the Data Adapter Interface](Implementing-the-Data-Adapter-Interface)
 
+- Appearance (texts, CSS, fonts and images) - chapter [Customizing Web Flow Appearance](Customizing-Web-Flow-Appearance)
+- Integration with clients backends - chapter [Implementing the Data Adapter Interface](Implementing-the-Data-Adapter-Interface)

@@ -1,3 +1,8 @@
+---
+layout: page
+title: Customizing PowerAuth Web Flow Appearance
+---
+
 Web Flow resources which can be customized are available in the ext-resources folder:
 
 - https://github.com/lime-company/powerauth-webflow-customization/tree/master/ext-resources
@@ -48,11 +53,10 @@ Web Flow images are stored in `ext-resources/images` folder, see:
 
 After you make a copy of the `powerauth-webflow-customization` project, you can update the images and deploy changes to the folder `/path/to/your/ext-resources/css`.
 
-You can also add new images and configure these images in overridden CSS files. 
+You can also add new images and configure these images in overridden CSS files.
 
 ## Customizing Web Flow Fonts
 
 Additional fonts for Web Flow can be stored in `ext-resources/fonts` folder (currently not available in the customization project - standard HTML fonts are used in Web Flow).
 
 After you make a copy of the `powerauth-webflow-customization` project, you can add new fonts to the folder `/path/to/your/ext-resources/fonts` and update the `customization.css` file (see above) to use the added fonts in Web Flow.
-
