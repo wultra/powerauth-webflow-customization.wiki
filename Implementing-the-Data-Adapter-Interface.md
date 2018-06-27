@@ -7,14 +7,17 @@ Data Adapter is used for connecting Web Flow to client backend systems. It allow
 
 ## DataAdapter Interface
 
-The interface methods are defined in the [DataAdapter interface](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java):
+The interface methods are defined in the [DataAdapter interface](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/app/dataadapter/api/DataAdapter.java):
 
-- [authenticateUser](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L44) - perform user authentication with remote backend based on provided credentials
-- [fetchUserDetail](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L53) - retrieve user details for given user ID
+- [authenticateUser](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/app/dataadapter/api/DataAdapter.java#L43) - perform user authentication with remote backend based on provided credentials
+- [fetchUserDetail](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/app/dataadapter/api/DataAdapter.java#L52) - retrieve user details for given user ID
 - [fetchBankAccounts](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L65) - retrieve bank account information for given user
-- [formDataChangedNotification](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L74) - method is called when operation form data changes to allow notification of client backends
-- [operationChangedNotification](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L83) - method is called when operation status changes to allow notification of client backends
-- [sendAuthorizationSMS](https://github.com/lime-company/powerauth-webflow-customization/blob/3e2a7c1a2ad926e3dfeffff7b5df449e50480b4e/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/api/DataAdapter.java#L92) - send authorization SMS with OTP
+- [decorateFormData](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/app/dataadapter/api/DataAdapter.java#L62) - retrieve form data and decorate it
+- [formDataChangedNotification](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/app/dataadapter/api/DataAdapter.java#L71) - method is called when operation form data changes to allow notification of client backends
+- [operationChangedNotification](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/app/dataadapter/api/DataAdapter.java#L80) - method is called when operation status changes to allow notification of client backends
+- [generateAuthorizationCode](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/app/dataadapter/api/DataAdapter.java#L89) - generate authorization code for authorization SMS message
+- [generateSMSText](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/app/dataadapter/api/DataAdapter.java#L100) - generate SMS text for authorization SMS message
+- [sendAuthorizationSMS](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/app/dataadapter/api/DataAdapter.java#L110) - send authorization SMS message
 
 ## Customizing Data Adapter
 
