@@ -36,4 +36,4 @@ Following steps are required for customization of Data Adapter.
   - Clone project [powerauth-webflow-customization](https://github.com/lime-company/powerauth-webflow-customization) from GitHub.
   - Update the pom.xml to add any required additional dependencies.
   - Create proprietary client (+ client config) for your web services.
-  - Implement the Data Adapter interface by providing your own implementation in the [DataAdapterService class](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/lib/dataadapter/impl/service/DataAdapterService.java). You can override the sample implementation.
+  - Implement the Data Adapter interface by providing your own implementation in the [DataAdapterService class](https://github.com/lime-company/powerauth-webflow-customization/blob/develop/powerauth-data-adapter/src/main/java/io/getlime/security/powerauth/app/dataadapter/impl/service/DataAdapterService.java). You can override the sample implementation.
