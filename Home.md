@@ -9,3 +9,4 @@ Web Flow can be customized in two main areas:
 
 - Appearance (texts, CSS, fonts and images) - chapter [Customizing Web Flow Appearance](./Customizing-Web-Flow-Appearance)
 - Integration with clients backends - chapter [Implementing the Data Adapter Interface](./Implementing-the-Data-Adapter-Interface)
+- Integration with Web Flow - chapter [Data Adapter REST API Reference](https://github.com/lime-company/powerauth-webflow/wiki/Data-Adapter-REST-API-Reference)
