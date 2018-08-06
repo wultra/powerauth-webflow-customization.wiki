@@ -57,6 +57,7 @@ You can also add new images and configure these images in overridden CSS files.
 
 ## Customizing Web Flow Fonts
 
-Additional fonts for Web Flow can be stored in `ext-resources/fonts` folder (currently not available in the customization project - standard HTML fonts are used in Web Flow).
+Additional fonts for Web Flow can be stored in `ext-resources/fonts` folder, see:
+- [ext-resources/fonts](https://github.com/lime-company/powerauth-webflow-customization/blob/master/ext-resources/fonts)
 
 After you make a copy of the `powerauth-webflow-customization` project, you can add new fonts to the folder `/path/to/your/ext-resources/fonts` and update the `customization.css` file (see above) to use the added fonts in Web Flow.
