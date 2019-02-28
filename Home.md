@@ -1,7 +1,8 @@
----
-layout: page
-title: PowerAuth Web Flow Customization
----
+***
+**PowerAuth Web Flow Customization documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-webflow-customization/**
+
+**Please use the new developer portal to access documentation.**
+***
 
 The purpose of this project is to provide client specific customization, such as adapting to client backend APIs, CSS customization, updated texts, images, fonts and other changes required for customizing Web Flow for clients.
 

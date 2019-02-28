@@ -1,7 +1,8 @@
----
-layout: page
-title: Customizing PowerAuth Web Flow Appearance
----
+***
+**PowerAuth Web Flow Customization documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-webflow-customization/Customizing-Web-Flow-Appearance**
+
+**Please use the new developer portal to access documentation.**
+***
 
 Web Flow resources which can be customized are available in the ext-resources folder:
 

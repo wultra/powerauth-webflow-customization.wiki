@@ -1,7 +1,8 @@
----
-layout: page
-title: Implementing the Data Adapter Interface
----
+***
+**PowerAuth Web Flow Customization documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-webflow-customization/Implementing-the-Data-Adapter-Interface**
+
+**Please use the new developer portal to access documentation.**
+***
 
 Data Adapter is used for connecting Web Flow to client backend systems. It allows to interact with backends for user authentication, SMS authorization, read additional data required for the operation as well as notify client backend about operation changes.   
 
