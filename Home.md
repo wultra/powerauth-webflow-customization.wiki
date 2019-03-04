@@ -1,5 +1,5 @@
 ***
-**PowerAuth Web Flow Customization documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-webflow-customization/**
+**PowerAuth Web Flow Customization documentation has been moved to: https://developers.wultra.com/docs/current/powerauth-webflow-customization/**
 
 **Please use the new developer portal to access documentation.**
 ***
